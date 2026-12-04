@@ -106,20 +106,29 @@ I'm a Computer Science and Engineering (Data Science) undergraduate passionate a
 <p>End-to-end ETL pipeline integrating 6 CRM/ERP CSV sources with 60K+ sales records.</p>
 <p><b>Highlights:</b> Bronze/Silver/Gold architecture, data cleansing, star schema and data-quality checks.</p>
 <p><b>Stack:</b> SQL Server, T-SQL, Medallion Architecture</p>
+<a href="https://github.com/MayurTetwar/sql-data-warehouse-project">Repository</a>
 </td>
 </tr>
 </table>
 
 ## 📊 GitHub Analytics
 
+
+## 📊 GitHub Analytics
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MayurTetwar&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117" alt="GitHub statistics" />
-<img width="49%" src="https://streak-stats.demolab.com?user=MayurTetwar&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117" alt="GitHub streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=MayurTetwar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayurTetwar&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117" alt="Repository languages" />
+  <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MayurTetwar&amp;bg_color=0D1117&amp;color=A5B4FC&amp;line=818CF8&amp;point=C4B5FD&amp;area=true&amp;hide_border=true" alt="Contribution activity graph" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MayurTetwar&theme=tokyonight" alt="GitHub Statistics" />
+
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MayurTetwar&theme=tokyonight" alt="Repository Languages" />
+
+  <br/><br/>
+
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MayurTetwar&theme=tokyonight" alt="Contribution Activity Graph" />
 
 </div>
 
