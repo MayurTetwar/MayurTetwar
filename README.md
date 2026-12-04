@@ -113,22 +113,9 @@ I'm a Computer Science and Engineering (Data Science) undergraduate passionate a
 
 ## 📊 GitHub Analytics
 
-
-## 📊 GitHub Analytics
-
 <div align="center">
 
   <img width="70%" src="https://streak-stats.demolab.com?user=MayurTetwar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-  <br/><br/>
-
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MayurTetwar&theme=tokyonight" alt="GitHub Statistics" />
-
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MayurTetwar&theme=tokyonight" alt="Repository Languages" />
-
-  <br/><br/>
-
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MayurTetwar&theme=tokyonight" alt="Contribution Activity Graph" />
 
 </div>
 
