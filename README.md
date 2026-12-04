@@ -27,17 +27,11 @@ I'm a Computer Science and Engineering (Data Science) undergraduate passionate a
 | :---: | :---: | :---: | :---: |
 | **1,500+** | **2067 · Knight** | **1625 · 3★** | **1286** |
 
-</div>
-
 | Platform | Highlights |
 | :--- | :--- |
 | [LeetCode](https://leetcode.com/u/Mayur511/) | Top 1.77% · Global rank 727 (Weekly 491) · Rank 984 (Biweekly 178) |
 | [CodeChef](https://www.codechef.com/users/m05ayur) | Top 12% · Global rank 86 (Starters 225) · Rank 258 (Starters 226) |
 | [Codeforces](https://codeforces.com/profile/mayurbhai) | Top 24% · Global rank 1714 (Round 1086, Div. 3) |
-
-<div align="center">
-
-<a href="https://leetcode.com/u/Mayur511/"><img width="70%" src="https://leetcard.jacoblin.cool/Mayur511?theme=dark&amp;font=Fira%20Code&amp;ext=contest" alt="Live LeetCode statistics" /></a>
 
 </div>
 
