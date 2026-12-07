@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering (Data Science) undergraduate passionate about building scalable software solutions and data-driven intelligent systems. I enjoy tackling complex real-world problems through algorithms, software engineering and machine learning.
+I'm a Computer Science and Engineering (Data Science) undergraduate passionate about building scalable AI + software solutions and data-driven intelligent systems. I enjoy tackling complex real-world problems through algorithms, software engineering, Agentic AI and machine learning.
 
 - 🎓 B.Tech (2023–2027) · Shri Ramdeobaba College of Engineering and Management, Nagpur · **9.43/10 CGPA**
 - 💡 Interested in backend engineering, Agentic AI, machine learning and data engineering.
